@@ -1,3 +1,6 @@
 Ideas:
 
-ddd
+jewelery website
+colourful website
+infomative
+
